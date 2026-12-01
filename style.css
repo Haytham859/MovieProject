@@ -1,0 +1,195 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+header {
+
+    display: flex;
+    background-color: rgb(22, 19, 19);
+    color: white;
+    justify-content: center;
+    gap: 70px;
+    align-items: center;
+    padding: 15px 0px;
+    position: fixed;
+    right: 0px;
+    left: 0px;
+    top: 0px;
+}
+
+header .logo{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+header .logo h1{
+    font-size: 20px;
+}
+
+header nav ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.4s;
+}
+
+nav ul li a:hover{
+color: rgb(237, 85, 110);
+}
+
+header .input-section{
+    display: flex;
+    gap: 20px;
+}
+header .input-section .signin a{
+    color: white;
+    text-decoration: none;
+    background:linear-gradient(to right,rgb(237, 85, 110),rgb(223, 0, 104)) ;
+    padding: 8px 25px;
+    border-radius: 5px;
+}
+
+main{
+    color: white;
+background-image: url("images/home__bg.jpg");
+height: 100vh;
+padding: 100px;
+background-position: center;
+background-size: cover;
+}
+main .content{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+    align-items: center;
+    
+}
+main .content .arrows{
+    display: flex;
+    gap: 20px;
+}
+
+.arrows i{
+    border: 2px solid deeppink;
+    padding: 6px    ;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+.arrows i:hover{
+    background-color: deeppink;
+}
+
+main .content h1{
+    font-size: 40px;
+}
+.movies{
+    display: flex;
+    justify-content: space-between;
+}
+
+.movies .movie{
+    text-align: center;
+}
+.movies .movie .movie-image img{
+    width: 190px;
+    height: 250px;
+    border-radius: 15px;
+    transition: 1s;
+}
+.movies .movie .movie-image img:hover{
+
+    width: 200px;
+    height: 290px;
+}
+
+.movie .movie-content{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.movie-content p i{
+    color: gold;
+}
+.movie-content h4{
+    color: deeppink;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+footer .copyright{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.copyright img{
+    width: 25px;
+    height: 25px;
+}
+footer .createdby span{
+    color: deeppink;
+}
+
+.s{
+background-color: gray;
+}
+
+
+/*-----------------*/
+.signin{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #2b2b31;
+
+}
+
+.signin .main{
+    background-color: gray;
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    border-radius: 10px;
+    padding-top: 20px;
+    box-shadow: 10px 10px 20px rgb(255, 83, 111);
+}
+.main h1{
+    margin-bottom: 20px;
+}
+.main form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.main form div input
+{
+    width: 200px;
+    height: 20px;
+    border-radius: 10px;
+    border: 2px solid rgb(255, 83, 111);
+    transition: 0.5s;
+}
+
+#btn{
+    box-shadow: 10px 10px 20px rgb(255, 83, 111);
+}
+#btn:hover{
+    background-color:rgb(255, 83, 111) ;
+        box-shadow: 10px 10px 20px rgb(255, 83, 111);
+
+}
